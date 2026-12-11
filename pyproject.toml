@@ -1,0 +1,10 @@
+[project]
+name = "banks-etl"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2.1",
+    "requests",
+    "beautifulsoup4",
+    "lxml"
+]
