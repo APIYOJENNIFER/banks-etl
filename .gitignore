@@ -1,0 +1,21 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Packaging artifacts
+/build/
+/dist/
+*.egg-info/
+
+# macOS metadata
+.DS_Store
+
+# Generated pipeline files
+/Banks.db
+/Banks.db-journal
+/Banks.db-shm
+/Banks.db-wal
+/Largest_banks_data.csv
+/code_log.txt
